@@ -138,6 +138,18 @@ A personal learning workspace that connects classroom conversations, source-back
 
 [Project guide ↗](https://github.com/salman0H/Hashieh#readme) · [راهنمای فارسی ↗](https://github.com/salman0H/Hashieh/blob/main/README.fa.md)
 
+### ◈ 06 / [telegram_daily_bot](https://github.com/salman0H/telegram_daily_bot)
+
+A zero-server Persian daily intelligence pipeline delivering morning digests to Telegram and publishing a personalized static web edition on GitHub Pages.
+
+- Shared concurrent Python collectors feeding two independent pipelines: concise Telegram delivery and batched Groq-enriched website JSON with strict schema validation and per-section fallback preservation.
+- A modular React, TypeScript, and Ant Design web dashboard featuring a live Jalali clock, tooltip-driven weather/calendar/music/NASA widgets, Markdown-rendered personal study notes, and client-side `localStorage` personalization.
+- Scheduled GitHub Actions workflows for daily delivery, atomic GitHub Pages deployment, weekly Google Docs knowledge sync, and editable JSON source configuration.
+
+**Built with:** Python · React · TypeScript · Ant Design · Zod · Vite · GitHub Actions · GitHub Pages
+
+[Explore the live site ↗](https://salman0h.github.io/telegram_daily_bot/)
+
 ---
 
 ## ⌁ Following the data: GoldTrax
